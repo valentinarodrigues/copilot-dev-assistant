@@ -1,0 +1,12 @@
+name: Dev Assistant
+description: PR reviews, commit messages, error diagnosis, and dependency audits — inside Copilot Chat.
+agent_url: https://your-deployment-url.com/agent
+slug: dev-assistant
+category: developer-tools
+permissions:
+  - read:user
+  - repo          # needed to fetch PRs via Octokit
+marketplace:
+  tagline: "Your senior engineer, available in Copilot Chat"
+  website: https://github.com/valentinarodrigues/copilot-dev-assistant
+  support_url: https://github.com/valentinarodrigues/copilot-dev-assistant/issues

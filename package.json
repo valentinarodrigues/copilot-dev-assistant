@@ -1,0 +1,17 @@
+{
+  "name": "copilot-dev-assistant",
+  "version": "1.0.0",
+  "description": "GitHub Copilot Extension for developer workflows: PR review, commit messages, error explanation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@copilot-extensions/preview-sdk": "^0.6.0",
+    "@octokit/rest": "^21.0.0",
+    "express": "^4.19.2"
+  },
+  "engines": { "node": ">=20" }
+}
