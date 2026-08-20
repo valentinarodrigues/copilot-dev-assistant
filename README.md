@@ -80,6 +80,6 @@ npx ngrok http 3000
 
 ## Publishing to GitHub Marketplace
 
-1. Complete GitHub's [Copilot Extension verification](https://docs.github.com/en/copilot/building-copilot-extensions)
+1. Complete GitHub's [Copilot Extension verification](https://docs.github.com/en/copilot/building-copilot-extensions/about-building-copilot-extensions)
 2. Add marketplace metadata to `.github/copilot-extension.yml`
 3. Submit via your GitHub App's Marketplace listing page
